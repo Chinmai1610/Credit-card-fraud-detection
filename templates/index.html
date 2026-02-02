@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Fraud Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+<div class="container mt-5">
+    <div class="card p-4 shadow">
+        <h2 class="text-center mb-4">Credit Card Fraud Detection</h2>
+
+        <form method="POST">
+            <div class="mb-3">
+                <label class="form-label">Time</label>
+                <input type="number" placeholder="Enter the time" step="any" name="time" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Amount</label>
+                <input type="number" placeholder="Enter the amount" step="any" name="amount" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Check Transaction
+            </button>
+        </form>
+
+        {% if result %}
+            <div class="alert alert-info mt-4 text-center">
+                <strong>{{ result }}</strong>
+            </div>
+        {% endif %}
+    </div>
+</div>
+</body>
+</html>
