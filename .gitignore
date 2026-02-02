@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# Data (Kaggle dataset is huge)
+data/
+*.csv
+
+# Models
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
